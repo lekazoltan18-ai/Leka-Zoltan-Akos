@@ -1,0 +1,2 @@
+C:\Users\tanulo\source\repos\Léka Zoltán Ákos\Léka Zoltán Ákos\obj\Debug\Léka Zoltán Ákos.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Léka Zoltán Ákos\Léka Zoltán Ákos\obj\Debug\Léka Zoltán Ákos.csproj.CoreCompileInputs.cache
